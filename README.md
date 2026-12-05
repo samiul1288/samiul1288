@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Samiul Haque Ruf - Full Stack Developer"/>
+  <img src="banner.svg" width="100%" alt="Samiul Haque Ruf - Full Stack Developer"/>
 </p>
 
 <p align="center">
