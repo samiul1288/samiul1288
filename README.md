@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <img width="100%" src="https://i.ibb.co.com/gFS2cLVs/Chat-GPT-Image-Jan-24-2026-09-41-29-AM.png" alt="Banner"/>
+  <img width="800" src="https://i.ibb.co/gFS2cLVs/Chat-GPT-Image-Jan-24-2026-09-41-29-AM.png" alt="Banner"/>
 </p>
 
 ---
