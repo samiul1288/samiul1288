@@ -1,9 +1,5 @@
-<h1 align="center">👋 Hi, I'm Samiul Haque Ruf</h1>
-
-<h3 align="center">Full Stack Developer | React | Next.js | Node.js</h3>
-
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+responsive+and+user-friendly+web+apps;Frontend+%2B+Backend+%2B+Database+%2B+Deployment;Always+learning%2C+always+building" alt="Typing SVG"/></a>
+  <img src="assets/banner.svg" width="100%" alt="Samiul Haque Ruf - Full Stack Developer"/>
 </p>
 
 <p align="center">
@@ -15,10 +11,6 @@
   <a href="https://github.com/samiul1288"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
   <a href="mailto:rufsamiul1288@gmail.com"><img src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
   <img src="https://komarev.com/ghpvc/?username=samiul1288&label=Profile+Views&color=0e75b6&style=for-the-badge" alt="views"/>
-</p>
-
-<p align="center">
-  <img width="800" src="https://i.ibb.co/gFS2cLVs/Chat-GPT-Image-Jan-24-2026-09-41-29-AM.png" alt="Banner"/>
 </p>
 
 ---
@@ -103,3 +95,4 @@ Currently, I am improving my skills through real-world projects and assignments.
 </div>
 
 <p align="center"><i>Thanks for stopping by! ⭐ If you like my work, consider giving a star.</i></p>
+
